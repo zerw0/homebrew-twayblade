@@ -4,8 +4,8 @@
 # for our tap only: homebrew/cask requires apps that pass Gatekeeper. Gatekeeper
 # asks on first launch; the caveat says how, and nothing here removes quarantine.
 cask "twayblade" do
-  version "0.1.1-rc.15"
-  sha256 "b906322a0355aaddd1c729295407fc5da9f37f0ee633e020255829503f4bcd13"
+  version "0.1.1-rc.16"
+  sha256 "79fac03e645f0aed375e79843d1bc68b24cbc680c389ac1611bdaee4a26dfb0a"
 
   url "https://github.com/zerw0/twayblade/releases/download/v#{version}/Twayblade-#{version}-arm64.dmg"
   name "Twayblade"
